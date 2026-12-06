@@ -137,4 +137,4 @@ Once you have completed your CV for a particular job you will need to send it wi
 
 ## Online Tests
 
-If an employer is interested in you, they might ask you to do an online test of some sort. You can practise doing them here [https://www.shl.com/shldirect/en/practice-tests/](https://www.shl.com/shldirect/en/practice-tests/) 
+If an employer is interested in you, they might ask you to do an online test of some sort. You can practise doing them here [https://www.shl.com/shldirect/en/practice-tests/](https://www.shl.com/shldirect/en/practice-tests/).
