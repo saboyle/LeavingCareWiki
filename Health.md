@@ -35,12 +35,9 @@ Contact the helpline at **Talk to Frank** [https://www.talktofrank.com/contact-f
 [https://www.nhs.uk/live-well/sexual-health/](https://www.nhs.uk/live-well/sexual-health/)
 
 
-**Brook** Sexual health services specifically for under 25s  [https://legacy.brook.org.uk/find-a-service](https://legacy.brook.org.uk/find-a-service)
-     
+**Brook** Sexual health services specifically for under 25s  [https://www.brook.org.uk/find-a-service/?googsrc=ai-uk](https://www.brook.org.uk/find-a-service/?googsrc=ai-uk)
  
- 
- 
- 
+
 
 ## Feeling bad? (Mental Health)
 If you feel you need help with something that happened to you, maybe you were hurt in some way while you were in care or before, or you feel sad, frightened, angry or just feel bad, these links show phone numbers where people are waiting to help you:
