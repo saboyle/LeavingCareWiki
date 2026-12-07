@@ -26,8 +26,7 @@ Contact the helpline at **Talk to Frank** [https://www.talktofrank.com/contact-f
 
 
 **Any addiction problems (drugs, drinking, gambling, pornography)**
-[https://www.mind.org.uk/information-support/types-of-mental-health-problems/recreational-drugs-alcohol-and-addiction/drug-and-alcohol-addiction-useful-contacts/#DrugSupportOrganisations](https://www.mind.org.uk/information-support/types-of-mental-health-problems/recreational-drugs-alcohol-and-addiction/drug-and-alcohol-addiction-useful-contacts/#DrugSupportOrganisations)
-
+[https://www.mind.org.uk/information-support/types-of-mental-health-problems/recreational-drugs-alcohol-and-addiction/drug-and-alcohol-addiction-useful-contacts/](https://www.mind.org.uk/information-support/types-of-mental-health-problems/recreational-drugs-alcohol-and-addiction/drug-and-alcohol-addiction-useful-contacts/)
 
 *
 
