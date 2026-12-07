@@ -5,7 +5,7 @@
 If you've had an accident and you need help quickly or feel very unwell, call **111**
 
 
-If you feel your life is in danger call **999**
+If it's an emergency – you're losing a lot of blood or having trouble breathing – call **999**
 
 
 If you're hurt but you can get to a hospital or clinic by yourself, find your nearest A&E or urgent treatment centre here
