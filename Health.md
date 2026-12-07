@@ -24,8 +24,9 @@ Need to find a local **GP (doctor)** or an **NHS dentist?** [https://www.nhs.uk/
 **Drug problems?**
 Contact the helpline at **Talk to Frank** [https://www.talktofrank.com/contact-frank](https://www.talktofrank.com/contact-frank)
 
-**NHS Addiction Services** get help with addictions like drinking or gambling
-[https://www.nhs.uk/live-well/healthy-body/addiction-what-is-it/](https://www.nhs.uk/live-well/healthy-body/addiction-what-is-it/)
+
+**Any addiction problems (drugs, drinking, gambling, pornography)**
+[https://www.mind.org.uk/information-support/types-of-mental-health-problems/recreational-drugs-alcohol-and-addiction/drug-and-alcohol-addiction-useful-contacts/#DrugSupportOrganisations](https://www.mind.org.uk/information-support/types-of-mental-health-problems/recreational-drugs-alcohol-and-addiction/drug-and-alcohol-addiction-useful-contacts/#DrugSupportOrganisations)
 
 
 *
