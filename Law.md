@@ -8,13 +8,8 @@ Find your local council and ask for **Children's Services**
 [https://www.gov.uk/find-local-council](https://www.gov.uk/find-local-council)
 
 
+You have been involved in a **stop and search**
 
-If you need help from somewhere else then contact one of these organisations:
-
-
-**Become** a charity for care leavers you can talk to about anything –
-Call their advice line on **0800 023 2023** 10am – 5pm Monday to Friday
-[https://becomecharity.org.uk/get-support/care-advice-service](https://becomecharity.org.uk/get-support/care-advice-service)
 
 
 ## You've been questioned or detained by the police
