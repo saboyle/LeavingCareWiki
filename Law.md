@@ -19,6 +19,9 @@ Call their advice line on **0800 023 2023** 10am – 5pm Monday to Friday
 
 ## You've been questioned or detained by the police
 
+As soon as you get to the police station, ask for a solicitor. You cannot be interviewed by the police without a solicitor if you have asked for one.
+
+
 This website provides information on everything you need to know [https://lawstuff.org.uk/police-and-law/](https://lawstuff.org.uk/police-and-law/)
 
 To understand what should happen during a **Stop and Search** by the police, watch this video [https://www.younghackney.org/advice/staying-safe/stop-and-search/](https://www.younghackney.org/advice/staying-safe/stop-and-search/)
@@ -29,8 +32,7 @@ If you have been taken to a police station, read your rights here
 [https://justtherightspace.org/wp-content/uploads/2023/05/rights-police-station-guide-children-young-people.pdf](https://justtherightspace.org/wp-content/uploads/2023/05/rights-police-station-guide-children-young-people.pdf)
 
 
-
-**Just For Kids Law** 24 hour helpline if you have been taken to a police station **07886 755321**
+*
 
 
 
