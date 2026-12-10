@@ -12,7 +12,7 @@ If you are over 18 and unemployed but looking for a job, you should contact your
 
 
 You might be told you can apply for **Universal Credit** 
-[https://www.gov.uk/universal-credit/eligibility?step-by-step-nav=7c08bbbf-a1ca-4cf5-850d-d9f2c796c750](https://www.gov.uk/universal-credit/eligibility?step-by-step-nav=7c08bbbf-a1ca-4cf5-850d-d9f2c796c750) (if you are told you do not qualify for Universal Credit, ask to be credited with National Insurance contributions to build up your entitlement)
+[https://www.gov.uk/universal-credit/eligibility?step-by-step-nav=7c08bbbf-a1ca-4cf5-850d-d9f2c796c750](https://www.gov.uk/universal-credit/eligibility?step-by-step-nav=7c08bbbf-a1ca-4cf5-850d-d9f2c796c750) 
 
 This requires quite a lot of information and needs to be done online. You can ask for help from either your **Personal Adviser** or from one of these organisations:
 
