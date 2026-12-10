@@ -8,9 +8,11 @@ Find your local council and ask for **Children's Services**
 [https://www.gov.uk/find-local-council](https://www.gov.uk/find-local-council)
 
 
-You have been involved in a **stop and search**. This is what should have happened:
+You have been involved in a **stop and search**. This video shows your rights:
 [https://www.younghackney.org/advice/staying-safe/stop-and-search/](https://www.younghackney.org/advice/staying-safe/stop-and-search/)
 
+Further information about police and the law
+[https://lawstuff.org.uk/police-and-law/](https://lawstuff.org.uk/police-and-law/)
 
 
 ## You've been taken to a police station
@@ -18,16 +20,9 @@ You have been involved in a **stop and search**. This is what should have happen
 
 As soon as you get to the police station, ask for a solicitor. You cannot be interviewed by the police without a solicitor if you have asked for one.
 
-
-This website provides information on everything you need to know [https://lawstuff.org.uk/police-and-law/](https://lawstuff.org.uk/police-and-law/)
-
-
-
-If you have been taken to a police station, read your rights here 
+Read all your rights here  
 [https://justtherightspace.org/wp-content/uploads/2023/05/rights-police-station-guide-children-young-people.pdf](https://justtherightspace.org/wp-content/uploads/2023/05/rights-police-station-guide-children-young-people.pdf)
 
-
-*
 
 
 
