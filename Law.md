@@ -8,6 +8,13 @@ Find your local council and ask for **Children's Services**
 [https://www.gov.uk/find-local-council](https://www.gov.uk/find-local-council)
 
 
+If you are not being supported by Children’s Services contact the National Youth Advocacy Service Support Hub on freephone **0808 808 1001**
+
+
+*
+
+
+
 You have been involved in a **stop and search**. This video shows your rights:
 [https://www.younghackney.org/advice/staying-safe/stop-and-search/](https://www.younghackney.org/advice/staying-safe/stop-and-search/)
 
