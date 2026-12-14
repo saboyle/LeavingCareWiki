@@ -15,10 +15,14 @@ If you are not being supported by Children’s Services contact the National You
 
 
 
-You have been involved in a **stop and search**. This video shows your rights:
+## You have been involved in a stop and search
+
+This video shows your rights:
 [https://www.younghackney.org/advice/staying-safe/stop-and-search/](https://www.younghackney.org/advice/staying-safe/stop-and-search/)
 
-Further information about police and the law
+
+
+Further information about police and the law (including stop and search):
 [https://lawstuff.org.uk/police-and-law/](https://lawstuff.org.uk/police-and-law/)
 
 
